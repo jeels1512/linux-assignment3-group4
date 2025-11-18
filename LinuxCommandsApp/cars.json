@@ -1,0 +1,51 @@
+[
+  {
+    "brand": "Tesla",
+    "model": "Model S",
+    "year": 2023,
+    "type": "Electric",
+    "price": "$85,000"
+  },
+  {
+    "brand": "BMW",
+    "model": "M5",
+    "year": 2022,
+    "type": "Sedan",
+    "price": "$110,000"
+  },
+  {
+    "brand": "Toyota",
+    "model": "Supra",
+    "year": 2021,
+    "type": "Sports",
+    "price": "$55,000"
+  },
+  {
+    "brand": "Ford",
+    "model": "Mustang GT",
+    "year": 2023,
+    "type": "Muscle",
+    "price": "$45,000"
+  },
+  {
+    "brand": "Lamborghini",
+    "model": "Huracán",
+    "year": 2022,
+    "type": "Supercar",
+    "price": "$260,000"
+  },
+  {
+    "brand": "Honda",
+    "model": "Civic",
+    "year": 2020,
+    "type": "Compact",
+    "price": "$25,000"
+  },
+  {
+    "brand": "Mercedes",
+    "model": "G Wagon",
+    "year": 2023,
+    "type": "Luxury SUV",
+    "price": "$180,000"
+  }
+]

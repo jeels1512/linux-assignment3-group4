@@ -1,0 +1,15 @@
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/bin/Debug/net8.0/LinuxCommandsApp
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/bin/Debug/net8.0/LinuxCommandsApp.deps.json
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/bin/Debug/net8.0/LinuxCommandsApp.runtimeconfig.json
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/bin/Debug/net8.0/LinuxCommandsApp.dll
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/bin/Debug/net8.0/LinuxCommandsApp.pdb
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/obj/Debug/net8.0/LinuxCommandsApp.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/obj/Debug/net8.0/LinuxCommandsApp.AssemblyInfoInputs.cache
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/obj/Debug/net8.0/LinuxCommandsApp.AssemblyInfo.cs
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/obj/Debug/net8.0/LinuxCommandsApp.csproj.CoreCompileInputs.cache
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/obj/Debug/net8.0/LinuxCommandsApp.sourcelink.json
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/obj/Debug/net8.0/LinuxCommandsApp.dll
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/obj/Debug/net8.0/refint/LinuxCommandsApp.dll
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/obj/Debug/net8.0/LinuxCommandsApp.pdb
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/obj/Debug/net8.0/LinuxCommandsApp.genruntimeconfig.cache
+/workspaces/linux-assignment3-group4/LinuxCommandsApp/obj/Debug/net8.0/ref/LinuxCommandsApp.dll
