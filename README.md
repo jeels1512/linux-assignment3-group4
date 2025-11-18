@@ -4,14 +4,14 @@
 
 ---
 
-## 👥 Group Members
+##  Group Members
 1. **Jeels Patel**
 2. **Vansh Desai**
 3. **Hemil Patel**
 
 ---
 
-## 📌 Project Description
+##  Project Description
 This project is a .NET Console Application created as part of Linux Assignment #3.  
 The application reads structured data from a JSON file and displays formatted output in the terminal using a blueprint class.
 
@@ -20,4 +20,4 @@ This demonstrates the ability to work with JSON arrays, object parsing, and cons
 
 ---
 
-## 📂 Folder Structure
+## Folder Structure
